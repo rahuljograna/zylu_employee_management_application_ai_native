@@ -1,17 +1,26 @@
-# zylu_employees
+# Zylu People — Flutter client
 
-A new Flutter project.
+Flutter 3.50 client for the employee directory. See the
+[root README](../README.md) for the full project and backend setup.
 
-## Getting Started
+```bash
+flutter pub get
+flutter run -d chrome          # or: flutter run -d macos
+```
 
-This project is a starting point for a Flutter application.
+The API defaults to `http://127.0.0.1:8000/api/v1`. Override it with:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter run -d chrome --dart-define=API_BASE_URL=http://10.0.2.2:8000/api/v1
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+`10.0.2.2` is the host machine from an Android emulator; use your LAN IP for a
+physical device.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter test      # 29 tests
+flutter analyze
+```
+
+- UI spec: [`spec/03-ui-spec.md`](../spec/03-ui-spec.md)
+- Architecture: [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md)
