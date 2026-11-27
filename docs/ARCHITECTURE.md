@@ -130,7 +130,8 @@ inline banner when a refresh fails but cached rows remain.
 
 - `< 600 px`: single column, 3 compact stat tiles
 - `600–1024 px`: single column, content capped at 720 px
-- `>= 1024 px`: two-column grid, content capped at 1100 px
+- `>= 1024 px`: card grid (cards capped at 540 px, so 2 columns near 1024 px and
+  3 on wider screens), content capped at 1100 px
 
 ## 4. Testing strategy
 

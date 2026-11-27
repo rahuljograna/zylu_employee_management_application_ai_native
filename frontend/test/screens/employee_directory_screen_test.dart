@@ -170,7 +170,7 @@ void main() {
     expect(find.byKey(const Key('detail-delete-button')), findsOneWidget);
   });
 
-  testWidgets('uses a two-column grid on wide screens', (tester) async {
+  testWidgets('uses a card grid on wide screens', (tester) async {
     tester.view.physicalSize = const Size(1400, 1000);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);

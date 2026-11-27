@@ -84,7 +84,7 @@ Inactive cards are rendered at 70 % opacity with a grey status pill.
 | ----------- | ------------------------------------------------------------- |
 | < 600       | Single column, stats as 3 compact tiles                        |
 | 600–1024    | Single column, max content width 720                           |
-| > 1024      | Two-column employee grid, max content width 1100              |
+| > 1024      | Multi-column card grid (cards capped at 540 px), content 1100  |
 
 ## 7. API configuration
 

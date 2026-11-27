@@ -78,7 +78,7 @@ Start the backend and Flutter web app per the README, then:
 | 12 | Submit a duplicate email | "The email has already been taken." under the email field |
 | 13 | Delete an employee | Confirmation dialog; after delete, count decreases and snackbar confirms |
 | 14 | Resize to < 600 px | Single column; filters wrap; FAB remains reachable |
-| 15 | Resize to > 1024 px | Two-column grid, content capped at 1100 px |
+| 15 | Resize to > 1024 px | Multi-column card grid, content capped at 1100 px |
 | 16 | Stop the backend and press refresh | Inline error banner (or full error state with Retry if no data) |
 | 17 | Restart backend and press Retry | Directory reloads |
 
